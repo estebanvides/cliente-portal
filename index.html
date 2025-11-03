@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal Cliente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Polko — Cliente</h2>
+      <ul>
+        <li>Resumen</li>
+        <li>Órdenes</li>
+        <li>Facturas</li>
+        <li>Pagos</li>
+        <li>Ajustes</li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header>
+        <h1>Resumen del Cliente</h1>
+        <button id="logout">Cerrar sesión</button>
+      </header>
+
+      <section class="cards">
+        <div class="card">
+          <p>Saldo pendiente</p>
+          <h3>$ 12.450</h3>
+          <small>Vence: 2025-11-10</small>
+        </div>
+        <div class="card">
+          <p>Última orden</p>
+          <h3>#33336</h3>
+          <small>En preparación</small>
+        </div>
+        <div class="card">
+          <p>Crédito disponible</p>
+          <h3>$ 5.000</h3>
+          <small>Renovación: 2026-01-01</small>
+        </div>
+      </section>
+
+      <section class="content">
+        <div class="table-section">
+          <h2>Movimientos recientes</h2>
+          <table id="movimientos">
+            <thead>
+              <tr><th>Fecha</th><th>Concepto</th><th>Importe</th><th>Estado</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="facturas">
+          <h2>Resumen de facturas</h2>
+          <div class="factura">
+            <p>Factura #1234</p><strong>$ 8.200</strong><span class="vencida">Vencida</span>
+          </div>
+          <div class="factura">
+            <p>Factura #1235</p><strong>$ 4.250</strong><span class="pendiente">Pendiente</span>
+          </div>
+          <button id="pagar">Pagar ahora</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

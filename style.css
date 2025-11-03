@@ -1,0 +1,40 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+body { background: #f5f7fa; color: #333; }
+.container { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 250px;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 1.5rem;
+}
+.sidebar h2 { margin-bottom: 1rem; color: #0ea5a4; }
+.sidebar ul { list-style: none; }
+.sidebar li { padding: 0.5rem 0; cursor: pointer; transition: 0.3s; }
+.sidebar li:hover { color: #0ea5a4; }
+.main { flex: 1; padding: 1.5rem; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+button {
+  background: #0ea5a4; color: white; border: none; padding: 0.6rem 1rem;
+  border-radius: 5px; cursor: pointer; transition: 0.3s;
+}
+button:hover { background: #0c8e8e; }
+.cards {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem; margin-bottom: 2rem;
+}
+.card {
+  background: #fff; padding: 1rem; border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.card p { color: #666; font-size: 0.9rem; }
+.card h3 { margin-top: 0.3rem; }
+.content { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; }
+.table-section, .facturas {
+  background: #fff; border-radius: 10px; padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+th, td { padding: 0.5rem; text-align: left; border-bottom: 1px solid #eee; }
+.factura { display: flex; justify-content: space-between; align-items: center; margin: 0.5rem 0; }
+.vencida { color: #d97706; }
+.pendiente { color: #059669; }
